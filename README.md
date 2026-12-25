@@ -61,6 +61,7 @@ Senior Full Stack Engineer with **8+ years of experience** developing and modern
 
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
+| **Quanto Gasto** | End-to-end encrypted, fast, offline-first personal finance and expense tracking web app (PWA) with customizable themes and cloud sync. | `PWA` · `E2E Encryption` · `Offline-First` · `Firebase` | [Live](https://quanto-gasto.web.app/) |
 | **prettier-battery-icon** | Lightweight, modern flat battery monitor for the macOS menu bar with real-time telemetry and native SF Pro typography. | `Objective-C` · `macOS` | [Repo](https://github.com/eduardomonteiro64/prettier-battery-icon) |
 | **eduardomonteiro64.github.io** | Bilingual (EN / PT-BR) portfolio & interactive resume with system-aware dark/light theme and scroll-driven animations. | `HTML5` · `CSS3` · `JavaScript` | [Repo](https://github.com/eduardomonteiro64/eduardomonteiro64.github.io) · [Live](https://eduardomonteiro64.github.io/) |
 | **Consultório** | FATEC Rubens Lara capstone project (TCC) — full-stack medical clinic management platform with REST API. | `React` · `Node.js` · `Express` · `MongoDB` | [Frontend](https://github.com/eduardomonteiro64/consultorio-frontend) · [Backend](https://github.com/eduardomonteiro64/consultorio-backend) |
